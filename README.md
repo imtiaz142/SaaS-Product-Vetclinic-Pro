@@ -223,4 +223,6 @@ The backend exposes a RESTful API at `http://localhost:8787/api` with the follow
 
 ## License
 
-This project is open source and available under the [MIT License](LICENSE).
+
+This project is open source and available under the [MIT License](LICENSE).  
+Copyright © 2026 Imtiaz Ali.
