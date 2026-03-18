@@ -1,0 +1,21 @@
+{
+  "name": "vetclinic-pro",
+  "version": "1.0.0",
+  "description": "Veterinary Clinic Management Desktop Application",
+  "private": true,
+  "main": "electron/main.js",
+  "scripts": {
+    "dev": "bash scripts/dev.sh",
+    "dev:python": "cd python && uvicorn main:app --reload --port 8787",
+    "dev:renderer": "cd renderer && npm run dev",
+    "dev:electron": "electron .",
+    "build:renderer": "cd renderer && npm run build",
+    "install:all": "cd renderer && npm install"
+  },
+  "devDependencies": {
+    "electron": "^28.1.0",
+    "typescript": "^5.3.3",
+    "concurrently": "^8.2.2",
+    "wait-on": "^7.2.0"
+  }
+}
